@@ -1,0 +1,60 @@
+Parameter,Value (mm unless noted),Source
+file_to_robot_dx,187.15,EXTRACTED
+floor_z_file,-19.33,EXTRACTED
+plate_thk,3.0,EXTRACTED
+lower_deck_bot,19.33,EXTRACTED
+lower_deck_top,22.33,EXTRACTED
+upper_deck_bot,47.33,EXTRACTED
+upper_deck_top,50.33,EXTRACTED
+wheelbase,117.13,EXTRACTED
+track,130.17,EXTRACTED
+axle_z,33.63,EXTRACTED
+tyre_d,67.26,EXTRACTED
+tyre_w,20.13,EXTRACTED
+tyre_outer_y,75.15,EXTRACTED
+hcsr04_scale,1.4285714285714286,EXTRACTED (correction)
+front_us_back_x,100.0,DESIGN
+front_us_center_z,35.33,DESIGN
+left_us_face_y,75.6,DESIGN
+left_us_board_bottom_z,50.83,DESIGN
+left_us_x,0.0,DESIGN
+esp32_pcb_bottom_z,71.33,DESIGN
+esp32_center,"(2.5, -36.0)",DESIGN
+l298n_center,"(-58.5, 0.0)",DESIGN
+l298n_pcb_bottom_z,56.33,DESIGN
+switch_xy,"(-92.5, 0.0)",DESIGN
+battery_center_x,-104.0,DESIGN
+tray_base_thk,2.0,DESIGN
+cell_d,18.5,PROVISIONAL
+cell_len,65.0,PROVISIONAL
+tcrt_sensor_face_z,6.0,PROVISIONAL (adjust)
+tcrt_slot_x,115.0,DESIGN
+tcrt_board,"(96.5, 20.5, 1.6)",DRAWING / PROVISIONAL
+tcrt_body_h,7.0,PROVISIONAL
+wall,1.8,DESIGN
+lip_len,7.0,DESIGN
+lip_thk,1.6,DESIGN
+joint_clear,0.3,DESIGN
+tyre_clear,4.0,DESIGN
+seam_x,-45.0,DESIGN
+body_x_front,134.0,DESIGN
+body_x_rear,-132.0,DESIGN
+fender_half_w,78.5,DESIGN
+waist_half_w,75.1,DESIGN
+skirt_z_ends,36.0,DESIGN
+skirt_z_beam,49.5,DESIGN
+skirt_z_waist,52.0,DESIGN
+us_hole_d,16.6,DESIGN
+voxel_shell,0.45,DESIGN
+voxel_small,0.2,DESIGN
+shell.R_ARCH (wheel-arch radius),38.03,DESIGN
+shell.SEAM (front/rear split X),-45.0,DESIGN
+"shell.MOUNT_FRONT (x,y,seat z)","(78.0, 0.0, 65.56)",DESIGN
+shell.MOUNT_REAR,"[(-96.0, 40.0, 76.58), (-96.0, -40.0, 76.58)]",DESIGN
+insert hole D / depth,"(4.0, 6.0)",DESIGN
+clearance hole D / counterbore D,"(3.4, 6.4)",DESIGN
+TCRT spacer length (default),4.73,DERIVED
+switch rocker top z,88.11,DERIVED
+"canopy (x0, a_front, a_rear, half-width, base z, height)","(2.0, 44.0, 41.0, 17.5, 80.5, 14.0)",DESIGN
+tumblehome slope / start z,"(0.3, 60.0)",DESIGN
+sill inset / height,"(1.6, 47.0)",DESIGN

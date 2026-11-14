@@ -1,0 +1,46 @@
+Type,Item,Qty,Material,Print colour,File,Volume,Note
+Printed,Shell_Front,1,PETG,white,03_STL_print_ready/Shell_Front.stl,65.669 cm3,assembly
+Printed,Shell_Rear,1,PETG,white,03_STL_print_ready/Shell_Rear.stl,44.034 cm3,assembly
+Printed,Canopy,1,PETG,black,03_STL_print_ready/Canopy.stl,5.814 cm3,assembly
+Printed,Rear_Hatch,1,PETG,black,03_STL_print_ready/Rear_Hatch.stl,3.19 cm3,assembly
+Printed,Rear_Wing,1,PETG,blue,03_STL_print_ready/Rear_Wing.stl,27.259 cm3,assembly
+Printed,Wing_Strut_L,1,PETG,black,03_STL_print_ready/Wing_Strut_L.stl,4.06 cm3,assembly
+Printed,Wing_Strut_R,1,PETG,black,03_STL_print_ready/Wing_Strut_R.stl,4.06 cm3,assembly
+Printed,FrontUS_Bracket,1,PETG,grey,03_STL_print_ready/FrontUS_Bracket.stl,4.872 cm3,assembly
+Printed,LeftUS_Bracket,1,PETG,grey,03_STL_print_ready/LeftUS_Bracket.stl,3.496 cm3,assembly
+Printed,ESP32_Cradle,1,PETG,grey,03_STL_print_ready/ESP32_Cradle.stl,4.116 cm3,assembly
+Printed,L298N_Switch_Carrier,1,PETG,grey,03_STL_print_ready/L298N_Switch_Carrier.stl,6.045 cm3,assembly
+Printed,Battery_Tray,1,PETG,grey,03_STL_print_ready/Battery_Tray.stl,8.803 cm3,assembly
+Printed,Battery_Rail_L,1,PETG,grey,03_STL_print_ready/Battery_Rail_L.stl,0.985 cm3,assembly
+Printed,Battery_Rail_R,1,PETG,grey,03_STL_print_ready/Battery_Rail_R.stl,0.985 cm3,assembly
+Printed,ShellMount_Nose,1,PETG,grey,03_STL_print_ready/ShellMount_Nose.stl,1.985 cm3,assembly
+Printed,ShellMount_RearL,1,PETG,grey,03_STL_print_ready/ShellMount_RearL.stl,3.491 cm3,assembly
+Printed,ShellMount_RearR,1,PETG,grey,03_STL_print_ready/ShellMount_RearR.stl,3.492 cm3,assembly
+Printed,TCRT_Spacer_L,1,PETG,grey,03_STL_print_ready/TCRT_Spacer_L.stl,0.126 cm3,assembly
+Printed,TCRT_Spacer_R,1,PETG,grey,03_STL_print_ready/TCRT_Spacer_R.stl,0.126 cm3,assembly
+Printed,TCRT_Spacer_Kit,1,PETG,grey,03_STL_print_ready/TCRT_Spacer_Kit.stl,0.831 cm3,print first / spare
+Printed,FitTest_Coupon_A,1,PETG,grey,03_STL_print_ready/FitTest_Coupon_A.stl,20.599 cm3,print first / spare
+Printed,FitTest_Coupon_B,1,PETG,grey,03_STL_print_ready/FitTest_Coupon_B.stl,4.468 cm3,print first / spare
+Fastener,"Heat-set insert M3, L 5.7 mm, OD 4.6 mm (e.g. Ruthex RX-M3x5.7) - hole 4.0 mm",27,steel / brass,,,,
+Fastener,Nut M3 DIN 934 (5.5 AF),16,steel / brass,,,,
+Fastener,Nut M3 nyloc DIN 985,2,steel / brass,,,,
+Fastener,"Screw M3 x 10 mm, ISO 10642 countersunk",4,steel / brass,,,,
+Fastener,"Screw M3 x 10 mm, ISO 7380 button head",8,steel / brass,,,,
+Fastener,"Screw M3 x 10 mm, knurled thumb screw (or BH)",2,steel / brass,,,,
+Fastener,"Screw M3 x 12 mm, ISO 7380 button head",3,steel / brass,,,,
+Fastener,"Screw M3 x 16 mm, ISO 7380 button head",2,steel / brass,,,,
+Fastener,"Screw M3 x 6 mm, ISO 7380 button head",6,steel / brass,,,,
+Fastener,"Screw M3 x 8 mm, ISO 10642 countersunk",16,steel / brass,,,,
+Fastener,"Screw M3 x 8 mm, ISO 7380 button head",8,steel / brass,,,,
+Replaced,"Chassis top-deck standoff screws M3 x 6 at (0,+/-56.55) and (-85.1,+/-45.05)",4,,,,,removed - replaced by M3x10 through brackets (counted above)
+Purchased (existing),"4WD acrylic chassis: 2 decks, 6 brass M3 standoffs 25 mm, 8 acrylic motor mounts, M3x30 bolts+nuts, wheels",1,,,,,unchanged
+Purchased (existing),TT DC gear motor (straight),4,,,,,unchanged
+Purchased (existing),"ESP32 DevKit 30-pin, micro-USB",1,,,,,
+Purchased (existing),L298N dual H-bridge module,1,,,,,
+Purchased (existing),HC-SR04 ultrasonic module,2,,,,,front + left
+Purchased (existing),5-channel TCRT5000 line-sensor board,1,,,,,geometry provisional
+Purchased (existing),2 x 18650 side-by-side holder + 2 cells,1,,,,,
+Purchased (existing),KCD11 rocker switch,1,,,,,
+Wiring (recommended),2-pin inline battery connector (JST-XH/XT30) + 80 mm slack loop,1,,,,,lets the tray slide out 50 mm
+Wiring (recommended),"Dupont female jumpers / housings, heat-shrink 1.5-2.5 mm, 2 mm cable ties",1,,,,,
+Wiring (required),Left HC-SR04: 4 wires soldered directly to header pins + heat-shrink (no plug fits),1,,,,,see design note
