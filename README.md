@@ -63,7 +63,7 @@ The same list is in [`Electrical/BOM.md`](Electrical/BOM.md) and [`Electrical/bo
 
 ### Wiring
 
-<img src="Electrical/MazeBot_Wiring_Diagram.jpg" alt="Wiring diagram" width="760">
+<img src="Electrical/MazeBot_Wiring_Diagram.jpeg" alt="Wiring diagram" width="760">
 
 The diagram was drawn in Tinkercad Circuits and shows an L293D H-bridge. The sketch targets an L298N.
 
