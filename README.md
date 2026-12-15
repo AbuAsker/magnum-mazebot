@@ -178,7 +178,3 @@ All behaviour is set by constants at the top of the sketch.
 | `Electrical/bom.csv` | Component export from Tinkercad |
 | `Electrical/MazeBot_Wiring_Diagram.jpg` | Wiring diagram |
 | `Docs/` | Renders and photos used in this README |
-
-## Team
-
-Team Git Hub.
