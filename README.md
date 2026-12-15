@@ -44,6 +44,108 @@ MazeBot follows the left wall of a maze, turns into every opening on its left, a
   </tr>
 </table>
 
+## Competition
+
+MazeBot is an autonomous robot competition run by the Center of Research Excellence in Renewable Energy and Power Systems (CREPS) at King Abdulaziz University. Each team has 2 to 4 members and registers one robot.
+
+### Format
+
+| Stage | Task | Limit |
+|-------|------|-------|
+| 1. Maze | Drive from the entrance to the exit of the maze | 300 s per attempt, 2 attempts |
+| 2. Line following | Follow a black line from the start square to the end square | 300 s per attempt, 2 attempts |
+
+The fastest completed attempt of each stage is the one that counts. The winner is the team with the highest total score among the teams that completed both stages.
+
+### Scoring
+
+The total is 100 points.
+
+| Category | Points | Judged by |
+|----------|--------|-----------|
+| Stage 1: Maze | 35 | Timing and referee observation |
+| Stage 2: Line following | 35 | Timing and referee observation |
+| Appearance | 20 | Judges, at inspection |
+| Innovation and programming | 10 | Judges, in a short interview |
+
+Each stage is worth 35 points:
+
+| Item | Points | How it is scored |
+|------|--------|------------------|
+| Completion | 12 | Given when the robot reaches the end |
+| Speed | 12 | By rank among the finishing teams: 12, 10, 8, 6, 5, 4, 3, then 2 for 8th place and below |
+| Accuracy | 6 | Starts at 6 and loses points for the events below, down to 0 |
+| No touch | 5 | Given only if nobody touches the robot after the start signal |
+
+Accuracy deductions:
+
+| Event | Stage 1 | Stage 2 |
+|-------|---------|---------|
+| Collision with a wall | 1 point each | Not applicable |
+| Leaving the line | Not applicable | 2 points each |
+| Stopping for more than 3 seconds | 1 point each | 1 point each |
+
+Touching the robot after the start signal: the first and second touch cost no points but remove the 5 no-touch points. From the third touch, 3 points are deducted per touch. The sixth touch ends the attempt as incomplete.
+
+### Robot rules
+
+- The robot fits in a 20 x 20 x 20 cm cube at the start of every attempt and stays inside it during the run, including wheels, sensors, mounts and wires.
+- It is fully autonomous. Remote control, Wi-Fi, Bluetooth and radio are not allowed, and wireless features are disabled in the firmware.
+- A robot may carry at most 5 sensors from the approved parts list, and a mounted sensor counts even if it is not connected. MazeBot uses exactly 5: two ultrasonic and three IR.
+- Electronic parts come from the approved parts list and cannot be replaced or modified. The robot has a main power switch that the judges can reach at once.
+- The organizers print the chassis and sensor mounts from STL files submitted by each team (up to 10 files, 100 MB each).
+- Teams write their own program, may use any algorithm, and must be able to explain it to the judges. The program must handle any maze layout, so replaying a fixed sequence of turns written for one layout is not allowed.
+- The robot must not mark, damage or touch the arena, or drop anything in it.
+
+### Arena
+
+There are two arenas of 2.00 m x 4.00 m, one for the maze and one for the line track.
+
+<table>
+  <tr>
+    <td width="42%" valign="top"><img src="Docs/MazeBot_Arena_Layout.png" alt="Maze arena dimensions"></td>
+    <td valign="top">
+
+**Maze**
+
+- Walls are built on a 0.40 m grid of 5 columns by 10 rows. Corridors are 0.40 m wide, measured between wall centers.
+- The outer wall has two openings of 0.40 m, one on the top edge and one on the bottom edge, in the third column from the left.
+- Three cells are marked with a circle.
+- The organizers may rotate, mirror or change the wall layout before or during the competition.
+- A clear collision costs accuracy points. Climbing, damaging or moving a wall ends the attempt at once. Light friction is allowed, and the robot may go back to cells it has already visited.
+- The lighting is the ambient light of the venue and may be uneven, so the sensors are calibrated on site.
+
+</td>
+  </tr>
+</table>
+
+**Line track**
+
+| Element | Dimensions |
+|---------|------------|
+| Line | Black, 2 cm wide, on a light floor |
+| Start square | Black, 0.40 x 0.40 m, on the bottom edge |
+| Zigzag | Three segments at 22 degrees, with 0.30 m side margins |
+| Triangle | 0.80 m base |
+| Straight and arc | 0.50 m straight leading to a semicircle of 0.40 m radius |
+| Straight and lettering | 0.80 m straight leading to the word CREPS |
+| Hexagons | Three hexagons with 0.22 m sides |
+| End square | Black, 0.40 x 0.40 m, on the top edge |
+
+If no part of the line is under the robot, it must find the line again by itself. After 10 seconds the team may request a touch.
+
+### Timeline
+
+| Stage | Dates |
+|-------|-------|
+| Registration | 29 October to 5 November |
+| Workshops | 8 to 19 November |
+| STL files for printing due | 16 November |
+| Training | 29 to 30 November |
+| Final competition | 1 to 2 December |
+
+Source: the official MazeBot Rule Book.
+
 ## Hardware
 
 | Component | Qty | Role |
@@ -59,7 +161,7 @@ MazeBot follows the left wall of a maze, turns into every opening on its left, a
 The same list is in [`Electrical/BOM.md`](Electrical/BOM.md) and [`Electrical/bom.csv`](Electrical/bom.csv).
 
 > [!NOTE]
-> The three IR sensors are connected to pins 11, 12 and 13, but the sketch does not read them. The car navigates with the two ultrasonic sensors only.
+> The three IR sensors are connected to pins 11, 12 and 13, but the sketch does not read them. The car navigates with the two ultrasonic sensors only. Together they make up the five sensors that the rules allow.
 
 ### Wiring
 
@@ -82,7 +184,7 @@ Both motors run at PWM 230 out of 255. Enable A drives the left motor and enable
 
 ## Mechanical design
 
-All parts are designed in SolidWorks. The sources, a STEP export of the full assembly and the printable STL files are in `3D_Design/`. The parts were sliced with Bambu Studio.
+All parts are designed in SolidWorks. The sources, a STEP export of the full assembly and the printable STL files are in `3D_Design/`.
 
 | Part | Description |
 |------|-------------|
@@ -101,7 +203,7 @@ The cover measures 184 x 194 mm and is 106 mm tall, inside the 20 x 20 x 20 cm l
 2. **Wire.** Connect the parts as shown in the wiring diagram and pin map.
 3. **Flash.**
    1. Install the [Arduino IDE](https://www.arduino.cc/en/software).
-   2. Open `Code/MazeBot/MazeBot.ino`. The folder name must match the sketch name.
+   2. Open `Code/MazeBot.ino`. The Arduino IDE asks to move the sketch into a folder named `MazeBot`. Accept it.
    3. Select **Arduino Uno** and the correct COM port, then click **Upload**.
 4. **Check.** Open the Serial Monitor at 115200 baud. It prints the live distances, detected openings and turns.
 5. **Run.** Switch the car on with the slide switch and place it in the maze.
@@ -165,16 +267,16 @@ All behaviour is set by constants at the top of the sketch.
 
 ## Known limitations and next steps
 
-- The IR sensors are wired but unused. They can be used for line following.
+- The sketch in this repository solves Stage 1 (the maze). Stage 2 (line following) needs the IR sensors, which are mounted and wired but not read by this sketch.
 - If the car swings left and right in a straight corridor, raise `leftLookAheadTime`. The sketch suggests 300 to 500 ms.
 
 ## Repository structure
 
 | Path | Contents |
 |------|----------|
-| `Code/MazeBot/MazeBot.ino` | Arduino sketch |
+| `Code/MazeBot.ino` | Arduino sketch |
 | `3D_Design/` | SolidWorks sources, STEP assembly and STL files |
 | `Electrical/BOM.md` | Bill of materials |
 | `Electrical/bom.csv` | Component export from Tinkercad |
-| `Electrical/MazeBot_Wiring_Diagram.jpg` | Wiring diagram |
-| `Docs/` | Renders and photos used in this README |
+| `Electrical/MazeBot_Wiring_Diagram.jpeg` | Wiring diagram |
+| `Docs/` | Renders, photos and diagrams used in this README |
