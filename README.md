@@ -35,7 +35,7 @@ MazeBot follows the left wall of a maze, turns into every opening on its left, a
     <td align="center"><sub>Cover, rear: spoiler on two struts</sub></td>
   </tr>
   <tr>
-    <td><img src="Docs/MazeBot_In_Maze.jpg" alt="MazeBot in the maze"></td>
+    <td><img src="Docs/MazeBot_In_Maze.jpeg" alt="MazeBot in the maze"></td>
     <td><img src="Docs/MazeBot_Printed_Parts_Overview.png" alt="Printed parts overview"></td>
   </tr>
   <tr>
