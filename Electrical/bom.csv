@@ -1,0 +1,9 @@
+﻿Name,Quantity,Component
+"U1","1"," Arduino Uno R3"
+"DIST1, DIST2","2"," Ultrasonic Distance Sensor (4-pin)"
+"1","1"," Breadboard Small"
+"M1, M2","2"," Hobby Gearmotor"
+"BAT1","1"," 9V Battery"
+"U7","1"," H-bridge Motor Driver"
+"U2, U3, U4","3"," IR sensor"
+"S1","1"," Slideswitch"
